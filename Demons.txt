@@ -1,0 +1,63 @@
+﻿Anubis (アヌビス)	シンジュウ	NA	18	14	18	17	14	697	52	Psychic, Kande, Hyper	40
+Anubis (アヌビス)	シンジュウ	NA	18	14	18	17	14	697	52	Psychic, Kande, Hyper	40
+Apis (アピス)	セイジュウ	NA	14	8	14	13	13	249	32	Psy, Medical	21
+Alraune (アルラウネ)	ゲンマ	NA	14	19	7	11	7	232	70	Marinkarin, Medika, Krink	20
+Werewolf (ウェアウルフ)	ジュウジン	Anfini	16	14	15	14	15	427	0	None	NA
+Werecat (ウェアキャット)	ジュウジン	Valhalla	13	13	10	13	7	91	36	Marinkarin, Hyper, Medical	NA
+Uonron (ウォンロン)	シンジュウ	NA	19	18	19	20	18	858	90	Gaboato, Tetraja, Krink	53
+Viy (ヴィー)	モレイ	Sky City	9	8	10	9	8	53	0	None	9
+Elf (エルフ)	ヨウセイ	Valhalla	9	15	7	12	5	76	64	Breeze, Marinkarin, Rikamu	NA
+Odin (オーディン)	マジン	NA	19	20	18	18	19	847	83	Breezaton, Etona, Medical	50
+Orias (オリアス)	ジュウジン	Valhalla	10	9	11	13	10	110	0	None	12
+Kali (カーリー)	キシン	NA	19	18	20	15	18	806	88	Boatona, Hack, Etona	45
+Kawancha (カワンチャ)	セイレイ	NA	13	12	11	12	13	195	51	Botora, Hack, Tetraja	19
+Ganesha (ガネーシャ)	マジン	NA	19	16	19	16	19	817	79	Hakyou, Hyper, Patch	48
+Chimera (キムイラ)	シンジュウ	NA	18	13	19	20	13	672	34	Breeza, Medi	30
+Cancer (キャンサー)	マジュウ	Daedalus	9	7	8	7	10	36	0	None	3
+Girtab (ギルタブ)	ジュウジン	Hellfire	15	13	14	14	14	335	0	None	NA
+Cuhullin (クーフーリン)	ゲンマ	NA	16	14	15	15	17	425	40	Botora, Hack, Tetraja	31
+Kutamu (クタム)	セイレイ	NA	10	10	9	10	16	100	23	Psy, Medical	13
+Krishna (クリシュナ)	マジン	NA	20	20	20	20	20	999	99	Gaboato, Hakyou, Gusrito	57
+Quetzalcoatl (ケツアルカトル)	マジュウ	Hellfire	16	10	15	17	15	417	0	None	NA
+Kelpie (ケルピー)	セイレイ	Valhalla	11	10	13	11	11	117	40	Psycho, Hammer	17
+Cerberus (ケルベロス)	マジュウ	Daedalus	11	11	12	12	9	180	20	Hammer, Sabato	NA
+Goblin (ゴブリン)	ヨウセイ	NA	10	8	9	8	9	65	0	None	7
+Giant (ジャイアント)	チレイ	Hellfire	15	13	15	11	15	349	0	None	NA
+Jinn (ジン)	ゲンマ	NA	17	17	12	17	13	483	85	Breezaton, Noppu, Patch	33
+Susanoo (スサノオ)	キシン	NA	18	12	18	13	17	597	33	Botora, Hack, Tetraja	37
+Stoneka (ストーンカ)	マジュウ	Mazurka	12	10	14	12	13	210	0	None	16
+Sphinx (スフィンクス)	シンジュウ	NA	17	20	17	18	15	678	87	Cyclone, Medika, Krink	43
+Siren (セイレーン)	ジュウジン	Sky City	9	11	8	11	6	68	49	Psycho, Gusrito, Tetraja	7
+Sobek (セベク)	セイジュウ	NA	15	11	15	16	14	497	57	Breeza, Medi	29
+Saurus (ソラス)	ジュウジン	Daedalus	8	7	7	7	7	32	0	None	1
+Tsukuyomi (ツクヨミ)	ゲンマ	NA	16	16	12	10	15	411	72	Psy, Dorumin, Patch	28
+Thor (トール)	キシン	NA	20	14	19	15	17	792	70	Psychic, Kande, Hyper	40
+Trent (トレント)	セイレイ	Sky City (non-random)	10	9	9	8	9	80	32	Psycho, Hammer	8
+Troll (トロール)	ヨウセイ	Valhalla	11	10	11	9	11	106	0	None	14
+Dawn (ドーン)	セイジュウ	NA	16	13	16	15	15	450	33	Psychic, Kande, Hyper	32
+Dryad (ドリアード)	ヨウセイ	Daedalus	8	10	6	5	7	48	0	None	3
+Dwarf (ドワーフ)	チレイ	Valhalla	10	9	11	8	10	95	0	None	NA
+Naga (ナーガ)	キシン	NA	17	12	17	14	13	481	40	Breeza, Medi	29
+Nekomata (ネコマタ)	マジュウ	Sky City	10	11	8	10	6	58	22	Marinkarin, Medi	6
+Gnome (ノーム)	チレイ	Daedalus	7	7	7	6	6	11	0	None	1
+Hanuman (ハヌマーン)	ゲンマ	NA	18	17	18	16	17	650	82	Cyclone, Prinpa, Tetraja	35
+Baku (バク)	セイジュウ	NA	10	10	12	11	9	110	25	Psy, Medical	10
+Basilisk (バジリスク)	マジュウ	Mazurka	16	13	16	14	14	171	0	None	NA
+Bastet (バステト)	セイジュウ	NA	15	17	10	15	8	304	72	Boatona, Marinkarin, Medika	25
+Varaha (バハラ)	マジュウ	Valhalla	12	11	11	12	12	205	0	None	14
+Barong (バロン)	シンジュウ	NA	19	19	18	18	17	781	72	Kandeon, Etona, Sabato	47
+Banda (バンダー)	マジュウ	Sky City	10	10	11	10	10	125	0	None	8
+Pazuzu (パズス)	セイレイ	NA	14	13	12	12	13	252	48	Psycho, Gusrito, Tetraja	21
+Fungus (ファンガス)	チレイ	Sky City	9	9	10	10	10	74	0	None	12
+Formorian (フォーモリア)	ヨウセイ	Valhalla (non-random), Mazurka	13	13	11	9	9	183	84	Hammer, Sabato	NA
+Puca (プーカ)	ヨウセイ	Valhalla	10	11	11	10	11	107	56	Botora, Kande, Tetraja	NA
+Hekketo (ヘケット)	ジュウジン	Daedalus	7	6	7	6	6	15	0	None	1
+Bogle (ボーグル)	ヨウセイ	Sky City	8	9	7	8	6	28	34	Psycho, Hammer	NA
+Yaksha (ヤシャ)	キシン	NA	18	17	14	19	14	596	64	Psychic, Dorumin, Patch	39
+Yomotsu Shikome (ヨモツシコメ)	モレイ	Sky City	8	9	8	9	7	38	24	Psy, Dorumin, Patch	5
+Lakshmi (ラクシュミ)	ゲンマ	NA	16	20	9	11	11	300	99	Breeza, Gusrito, Rikamu	26
+Rakee (ラケー)	チレイ	Mazurka	16	11	15	13	13	422	0	None	NA
+Lagoon (ラゴーン)	セイジュウ	NA	13	11	12	11	12	200	42	Psycho, Hammer	15
+Lamia (ラミア)	ジュウジン	Anfini	16	14	14	12	15	301	66	Botora, Kande, Tetraja	NA
+Remurian (レムリアン)	ジュウジン	Daedalus	8	7	7	8	7	34	0	None	1
+Wyvern (ワイバーン)	マジュウ	Anfini	17	11	16	16	16	502	0	None	NA
